@@ -1,5 +1,3 @@
-# BeviCSS
-
 ### Bem-vindo ao BeviCSS
 Este framework foi criado com o objetivo de auxiliar todo o desenvolvimento front-end da Bevi. Focado em trazer automação, facilidade e agilidade na hora de desenvolver qualquer página web, seja uma página mais simples ou uma página mais complexa.
 
