@@ -15,6 +15,19 @@ Crie seu arquivo **.css**/**.scss** principal do projeto, e adicione o seguinte 
 
 <br/>
 
+## Exemplo
+Crie seu arquivo **.css**/**.scss** principal do projeto, e adicione o seguinte código css:
+```css
+:root {
+  --bv-title-md: 2em;
+  --bv-text-md: 1.25em;
+}
+```
+
+<br/>
+<br/>
+<br/>
+
 ## Typography
 ### Font family
 **Valor padrão:**
@@ -94,3 +107,32 @@ Crie seu arquivo **.css**/**.scss** principal do projeto, e adicione o seguinte 
 --bv-block-content-md: 1rem;
 --bv-block-content-lg: 1.5rem;
 ```
+
+<br/>
+<br/>
+<br/>
+
+## Transition
+### Transition duration
+**Valor padrão:**
+
+```css
+--bv-duration-fast: 64ms;
+--bv-duration-normal: 256ms;
+--bv-duration-slow: 384ms;
+```
+<br/>
+
+### Transition timing function
+**Valor padrão:**
+
+```css
+--bv-ease-linear: linear;
+--bv-ease-in: cubic-bezier(0.47, 0, 0.75, 0.71);
+--bv-ease-out: cubic-bezier(0.39, 0.57, 0.56, 1);
+--bv-ease-in-out: cubic-bezier(0.44, 0.05, 0.55, 0.95);
+```
+
+<br/>
+
+## Scrollbar
