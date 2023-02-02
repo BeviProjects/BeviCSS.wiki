@@ -2,6 +2,28 @@
 
 Este framework foi criado com o objetivo de auxiliar todo o desenvolvimento front-end da Bevi. Focado em trazer automação, facilidade e agilidade na hora de desenvolver qualquer página web, seja uma página mais simples ou uma página mais complexa.
 
+<br/>
+<br/>
+
+## Como utilizar
+### Versão estável:
+
+```bash
+https://cdn.jsdelivr.net/gh/BeviProjects/BeviCSS@v1.0/dist/compressed/bevi.css
+```
+
+### Link HTML
+
+```html
+<link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/gh/BeviProjects/BeviCSS@v1.0/dist/compressed/bevi.css"
+/>
+```
+
+<br/>
+<br/>
+<br/>
 
 ## Sumário
 * [Painel de controle](https://github.com/BeviProjects/BeviCSS/wiki/Painel-de-controle)
