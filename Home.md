@@ -12,6 +12,8 @@ Este framework foi criado com o objetivo de auxiliar todo o desenvolvimento fron
 https://cdn.jsdelivr.net/gh/BeviProjects/BeviCSS@v1.0/dist/compressed/bevi.css
 ```
 
+<br/>
+
 ### Link HTML
 
 ```html
@@ -21,7 +23,6 @@ https://cdn.jsdelivr.net/gh/BeviProjects/BeviCSS@v1.0/dist/compressed/bevi.css
 />
 ```
 
-<br/>
 <br/>
 <br/>
 
