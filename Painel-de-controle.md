@@ -1,1 +1,87 @@
-O painel de controle é um arquivo .css que você pode adicionar em seu projeto, este arquivo será responsável por determinar os valores padrões usados em seu projeto, sendo assim é possível alterar configurações presentes no framework, tornando mais customizável para cada projeto.
+O painel de controle é um arquivo **.css** que você pode adicionar em seu projeto, este arquivo será responsável por determinar todas as variáveis padrões usadas em seu projeto, sendo assim é possível alterar configurações presentes no framework, tornando mais customizável para cada projeto.
+
+<br/>
+
+## Typography
+### Font family
+**Valor padrão:**
+
+`--bv-font-heading: Nunito, Arial, sans-serif;`
+
+`--bv-font-text: Nunito, Arial, sans-serif;`
+
+`--bv-font-form: Nunito, Arial, sans-serif;`
+
+<br/>
+
+### Font weight
+**Valor padrão:**
+
+`--bv-title-weight: 700;`
+
+`--bv-heading-weight: 700;`
+
+`--bv-font-weight: 400;`
+
+<br/>
+
+### Font color
+**Valor padrão:**
+
+`--bv-title-color: #000000;`
+
+`--bv-text-color: #212121;`
+
+<br/>
+
+### Classe heading / Tag <h.../>
+**Valor padrão:**
+
+`--bv-heading-01: 2.5em;`
+
+`--bv-heading-02: 2em;`
+
+`--bv-heading-03: 1.5em;`
+
+`--bv-heading-04: 1.25em;`
+
+`--bv-heading-05: 1em;`
+
+`--bv-heading-06: 0.75em;`
+
+<br/>
+
+### Classe title
+**Valor padrão:**
+
+`--bv-title-sm: 1.5em;`
+
+`--bv-title-md: 2em;`
+
+`--bv-title-lg: 2.5em;`
+
+<br/>
+
+### Classe text / Classe font-size
+**Valor padrão:**
+
+`--bv-text-xs: 0.625em;`
+
+`--bv-text-sm: 0.75em;`
+
+`--bv-text-md: 1em;`
+
+`--bv-text-lg: 1.25em;`
+
+`--bv-text-xl: 1.5em;`
+
+<br/>
+
+### Classe block-content
+**Valor padrão:**
+
+`--bv-block-content-sm: 0.5rem;`
+
+`--bv-block-content-md: 1rem;`
+
+`--bv-block-content-lg: 1.5rem;`
