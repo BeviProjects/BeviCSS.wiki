@@ -1,3 +1,3 @@
 ## Container
 ## Row
-## Col
+## Column
