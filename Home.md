@@ -3,7 +3,7 @@
 Este framework foi criado com o objetivo de auxiliar todo o desenvolvimento front-end da Bevi. Focado em trazer automação, facilidade e agilidade na hora de desenvolver qualquer página web, seja uma página mais simples ou uma página mais complexa.
 
 
-### Sumário
+## Sumário
 * [Painel de controle](https://github.com/BeviProjects/BeviCSS/wiki/Painel-de-controle)
 * * [Como utilizar](https://github.com/BeviProjects/BeviCSS/wiki/Painel-de-controle#como-utilizar)
 * * [Typography](https://github.com/BeviProjects/BeviCSS/wiki/Painel-de-controle#typography)
