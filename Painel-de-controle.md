@@ -1,0 +1,1 @@
+O painel de controle é um arquivo .css que você pode adicionar em seu projeto, este arquivo será responsável por determinar os valores padrões usados em seu projeto, sendo assim é possível alterar configurações presentes no framework, tornando mais customizável para cada projeto.
