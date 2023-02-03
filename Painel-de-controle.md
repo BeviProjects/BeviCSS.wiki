@@ -1,6 +1,7 @@
 O painel de controle é um arquivo **.css** que você pode adicionar em seu projeto, este arquivo será responsável por determinar todas as variáveis padrões usadas em seu projeto, sendo assim é possível alterar configurações presentes no framework, tornando mais customizável para cada projeto.
 
 <br/>
+<br/>
 
 ## Como utilizar
 Crie seu arquivo **.css**/**.scss** principal do projeto, e adicione o seguinte código css:
@@ -24,7 +25,6 @@ Crie seu arquivo **.css**/**.scss** principal do projeto, e adicione o seguinte 
 }
 ```
 
-<br/>
 <br/>
 <br/>
 
@@ -110,7 +110,6 @@ Crie seu arquivo **.css**/**.scss** principal do projeto, e adicione o seguinte 
 
 <br/>
 <br/>
-<br/>
 
 ## Transition
 ### Transition duration
@@ -121,6 +120,7 @@ Crie seu arquivo **.css**/**.scss** principal do projeto, e adicione o seguinte 
 --bv-duration-normal: 256ms;
 --bv-duration-slow: 384ms;
 ```
+
 <br/>
 
 ### Transition timing function
@@ -136,3 +136,12 @@ Crie seu arquivo **.css**/**.scss** principal do projeto, e adicione o seguinte 
 <br/>
 
 ## Scrollbar
+**Valor padrão:**
+
+```css
+--bv-scrollbar-size: .75rem;
+--bv-scrollbar-background: var(--bv-gray-02);
+--bv-scrollbar-radius: var(--bv-radius-md);
+--bv-scrollbar-color: var(--bv-violet-03);
+--bv-scrollbar-color-hover: var(--bv-primary-01);
+```
