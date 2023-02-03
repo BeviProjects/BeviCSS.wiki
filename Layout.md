@@ -28,7 +28,7 @@ Todos os containers podem ser divididos em 4 tamanhos diferentes, são eles:
 <br/>
 <br/>
 
-## Row
+## Linha
 
 ### Objetivo
 As linhas tem o objetivo de receber colunas, dessa forma é possível criar colunas ficam na horizontal em dispositivos maiores, possa se tornar vertical em dispositivos menores;
@@ -42,7 +42,7 @@ A sintaxe é simples, apenas o prefixo da Bevi `bv-` junto com o nome da linha `
 <br/>
 <br/>
 
-## Column
+## Coluna
 
 ### Objetivo
 As colunas são responsáveis por dividir o conteúdo em sessões dentro das linhas, permitindo ser quebrada em dispositivos menores. Por padrão cada coluna dentro de uma linha ajustará a largura automaticamente, mas o ideal é limitar ao máximo de 12 colunas por linhas.
