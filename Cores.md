@@ -1,5 +1,8 @@
 As cores utilizadas no BeviCSS são definidas com base na identidade visual da Bevi, com todos os tons usados na marca com suas variações.
 
+<br/>
+<br/>
+
 ## Cores
 ### Primary
 ```css
@@ -81,7 +84,6 @@ As cores utilizadas no BeviCSS são definidas com base na identidade visual da B
 --bv-purple-01: hsl(348, 92%, 42%) / rgba(204, 9, 47, 1) / #CC092F;
 ```
 
-<br/>
 <br/>
 <br/>
 
