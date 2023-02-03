@@ -5,6 +5,22 @@ Este framework foi criado com o objetivo de auxiliar todo o desenvolvimento fron
 <br/>
 <br/>
 
+## Sumário
+* [Como utilizar](https://github.com/BeviProjects/BeviCSS/wiki#como-utilizar)
+* [Painel de controle](https://github.com/BeviProjects/BeviCSS/wiki/Painel-de-controle)
+* * [Como utilizar](https://github.com/BeviProjects/BeviCSS/wiki/Painel-de-controle#como-utilizar)
+* * [Typography](https://github.com/BeviProjects/BeviCSS/wiki/Painel-de-controle#typography)
+* [Cores](https://github.com/BeviProjects/BeviCSS/wiki/Cores)
+* * [Cores](https://github.com/BeviProjects/BeviCSS/wiki/Cores#cores)
+* * [Classes](https://github.com/BeviProjects/BeviCSS/wiki/Cores#classes)
+* [Layout](https://github.com/BeviProjects/BeviCSS/wiki/Layout)
+* * [Container](https://github.com/BeviProjects/BeviCSS/wiki/Layout#container)
+* * [Row](https://github.com/BeviProjects/BeviCSS/wiki/Layout#row)
+* * [Column](https://github.com/BeviProjects/BeviCSS/wiki/Layout#column)
+
+<br/>
+<br/>
+
 ## Como utilizar
 ### Versão estável:
 
@@ -22,18 +38,3 @@ https://cdn.jsdelivr.net/gh/BeviProjects/BeviCSS@v1.0/dist/compressed/bevi.css
   href="https://cdn.jsdelivr.net/gh/BeviProjects/BeviCSS@v1.0/dist/compressed/bevi.css"
 />
 ```
-
-<br/>
-<br/>
-
-## Sumário
-* [Painel de controle](https://github.com/BeviProjects/BeviCSS/wiki/Painel-de-controle)
-* * [Como utilizar](https://github.com/BeviProjects/BeviCSS/wiki/Painel-de-controle#como-utilizar)
-* * [Typography](https://github.com/BeviProjects/BeviCSS/wiki/Painel-de-controle#typography)
-* [Cores](https://github.com/BeviProjects/BeviCSS/wiki/Cores)
-* * [Cores](https://github.com/BeviProjects/BeviCSS/wiki/Cores#cores)
-* * [Classes](https://github.com/BeviProjects/BeviCSS/wiki/Cores#classes)
-* [Layout](https://github.com/BeviProjects/BeviCSS/wiki/Layout)
-* * [Container](https://github.com/BeviProjects/BeviCSS/wiki/Layout#container)
-* * [Row](https://github.com/BeviProjects/BeviCSS/wiki/Layout#row)
-* * [Column](https://github.com/BeviProjects/BeviCSS/wiki/Layout#column)
