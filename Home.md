@@ -46,3 +46,8 @@ https://cdn.jsdelivr.net/gh/BeviProjects/BeviCSS@v1.0/dist/compressed/bevi.css
 ```css
 @import url('https://cdn.jsdelivr.net/gh/BeviProjects/BeviCSS@v1.0/dist/compressed/bevi.css');
 ```
+```css
+:root {
+
+}
+```
