@@ -6,7 +6,7 @@ Este framework foi criado com o objetivo de auxiliar todo o desenvolvimento fron
 <br/>
 
 ## Sumário
-* [Como utilizar](https://github.com/BeviProjects/BeviCSS/wiki#como-utilizar)
+* [Como começar](https://github.com/BeviProjects/BeviCSS/wiki#como-utilizar)
 * [Painel de controle](https://github.com/BeviProjects/BeviCSS/wiki/Painel-de-controle)
 * * [Como utilizar](https://github.com/BeviProjects/BeviCSS/wiki/Painel-de-controle#como-utilizar)
 * * [Typography](https://github.com/BeviProjects/BeviCSS/wiki/Painel-de-controle#typography)
@@ -21,14 +21,17 @@ Este framework foi criado com o objetivo de auxiliar todo o desenvolvimento fron
 <br/>
 <br/>
 
-## Como utilizar
-### Versão estável:
+## Como começar
+
+<br />
+
+### CDN Versão Estável:
 
 ```bash
 https://cdn.jsdelivr.net/gh/BeviProjects/BeviCSS@v1.0/dist/compressed/bevi.css
 ```
 
-<br/>
+<br />
 
 ### Link HTML
 
