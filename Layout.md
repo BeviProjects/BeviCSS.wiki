@@ -48,7 +48,7 @@ A sintaxe é simples, apenas o prefixo da Bevi `bv-` junto com o nome da linha `
 As colunas são responsáveis por dividir o conteúdo em sessões dentro das linhas, permitindo ser quebrada em dispositivos menores. Por padrão cada coluna dentro de uma linha ajustará a largura automaticamente, mas o ideal é limitar ao máximo de 12 colunas por linhas.
 
 ### Sintaxe
-A sintaxe é simples, apenas o prefixo da Bevi `bv-`junto com o nome da coluna `col` dessa forma:
+A sintaxe é simples, apenas o prefixo da Bevi `bv-` junto com o nome da coluna `col` dessa forma:
 ```html
 <div class="bv-col"> </div>
 ```
