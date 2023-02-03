@@ -1,1 +1,1 @@
-<p align="center">BeviCSS</p>
+<p align="center">BeviCSS - versão 1.0</p>
