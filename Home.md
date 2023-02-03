@@ -15,8 +15,9 @@ Este framework foi criado com o objetivo de auxiliar todo o desenvolvimento fron
 * * [Classes](https://github.com/BeviProjects/BeviCSS/wiki/Cores#classes)
 * [Layout](https://github.com/BeviProjects/BeviCSS/wiki/Layout)
 * * [Container](https://github.com/BeviProjects/BeviCSS/wiki/Layout#container)
-* * [Row](https://github.com/BeviProjects/BeviCSS/wiki/Layout#row)
-* * [Column](https://github.com/BeviProjects/BeviCSS/wiki/Layout#column)
+* * [Linha](https://github.com/BeviProjects/BeviCSS/wiki/Layout#row)
+* * [Coluna](https://github.com/BeviProjects/BeviCSS/wiki/Layout#column)
+* * [Coluna específica](https://github.com/BeviProjects/BeviCSS/wiki/Layout#coluna-especifica)
 
 <br/>
 <br/>
