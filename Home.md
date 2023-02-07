@@ -36,6 +36,11 @@ Este framework foi criado com o objetivo de auxiliar todo o desenvolvimento fron
         * [_font-weight_](https://github.com/BeviProjects/BeviCSS/wiki/Tipografia#font-weight)
         * [_font-style_](https://github.com/BeviProjects/BeviCSS/wiki/Tipografia#font-style)
         * [_line-height_](https://github.com/BeviProjects/BeviCSS/wiki/Tipografia#line-height)
+7. [**Flexbox**](https://github.com/BeviProjects/BeviCSS/wiki/Flexbox)
+   * [Display](https://github.com/BeviProjects/BeviCSS/wiki/Flexbox#display)
+   * [Flow](https://github.com/BeviProjects/BeviCSS/wiki/Flexbox#flow)
+   * [Justify](https://github.com/BeviProjects/BeviCSS/wiki/Flexbox#justify)
+   * [Align](https://github.com/BeviProjects/BeviCSS/wiki/Flexbox#align)
 
 <br/>
 <br/>
