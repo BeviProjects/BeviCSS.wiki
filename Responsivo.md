@@ -18,6 +18,7 @@ Por padrão o framweork está preparado para 5 tamanhos diferentes de telas, sem
 
 ## Classes
 Em algumas classes já criadas no framework é possível definir diretamente o responsivo, então para utilizar é preciso apenas definir o nome da tela que deseja aplica, junto com a classe que será aplicada, dessa forma:
+
 ```css
 <div class="ds-flex lg:ds-none"> </div>
 ```
