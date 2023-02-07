@@ -7,7 +7,7 @@ Este framework foi criado com o objetivo de auxiliar todo o desenvolvimento fron
 
 ## Sumário
 
-1. [**Como começar**](https://github.com/BeviProjects/BeviCSS/wiki#como-utilizar)
+1. [**Como começar**](https://github.com/BeviProjects/BeviCSS/wiki#como-come%C3%A7ar)
 2. [**Painel de controle**](https://github.com/BeviProjects/BeviCSS/wiki/Painel-de-controle)
    * [Como utilizar](https://github.com/BeviProjects/BeviCSS/wiki/Painel-de-controle#como-utilizar)
    * [Typography](https://github.com/BeviProjects/BeviCSS/wiki/Painel-de-controle#typography)
