@@ -48,3 +48,17 @@ Justify content é um atributo css que permite o controle de alinhamento de cont
 | .justify-between | space-between |
 | .justify-around | space-around |
 | .justify-evenly | space-evenly |
+
+<br/>
+<br/>
+
+## Align
+Align items é uma propriedade css que permite 
+
+| Classe | Valor |
+| --- | --- |
+| .align-start | flex-start |
+| .align-center | center |
+| .align-end | flex-end |
+| .align-stretch | stretch |
+| .align-baseline | baseline |
