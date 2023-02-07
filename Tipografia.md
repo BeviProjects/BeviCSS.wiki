@@ -146,7 +146,7 @@ Assim como os headings os textos possuem seus respectivos tamanhos, são eles:
 </div>
 ```
 
-ps: Caso queira algum outro tamanho de espaçamento, é possível combinar com a propriedade `gap` presente na estrutura de GAP.
+**Ps:** Caso queira algum outro tamanho de espaçamento, é possível combinar com a propriedade `gap` presente na estrutura de GAP.
 
 <br/>
 <br/>
@@ -154,6 +154,54 @@ ps: Caso queira algum outro tamanho de espaçamento, é possível combinar com a
 ## Auxiliares
 Essas são classes que auxiliam no desenvolvimento de páginas, trazendo mais atributos css de utilidade.
 
+### text-align
 
+| Classes | Valores |
+| --- | --- |
+| .text-align | left |
+| .text-align | right |
+| .text-align | center |
+| .text-align | justify |
 
+**Como utilizar:**
+```html
+<p class="text-align-center">Texto</p>
+```
 
+<br/>
+
+### text-transform
+
+| Classes | Valores |
+| --- | --- |
+| .text-transform | none |
+| .text-transform | capitalize |
+| .text-transform | uppercase |
+| .text-transform | lowercase |
+| .text-transform | full-width |
+| .text-transform | full-size-kana |
+
+**Como utilizar:**
+```html
+<p class="text-tranform-uppercase">Texto</p>
+```
+
+<br/>
+
+### text-decoration
+
+| Classes | Valores |
+| --- | --- |
+| .text-transform | none |
+| .text-transform | capitalize |
+| .text-transform | uppercase |
+| .text-transform | lowercase |
+| .text-transform | full-width |
+| .text-transform | full-size-kana |
+
+**Como utilizar:**
+```html
+<p class="text-tranform-uppercase">Texto</p>
+```
+
+<br/>
