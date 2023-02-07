@@ -205,3 +205,53 @@ Essas são classes que auxiliam no desenvolvimento de páginas, trazendo mais at
 ```
 
 <br/>
+
+### font-weight
+
+| Classes | Valores |
+| --- | --- |
+| .font-weight | 200 _ou_ extra-light |
+| .font-weight | 300 _ou_ light |
+| .font-weight | 400 _ou_ regular |
+| .font-weight | 500 _ou_ medium |
+| .font-weight | 600 _ou_ semi-bold |
+| .font-weight | 700 _ou_ bold |
+| .font-weight | 800 _ou_ extra-bold |
+| .font-weight | 900 _ou_ black |
+| .font-weight | 1000 _ou_ weight |
+
+**Como utilizar:**
+```html
+<p class="font-weight-700">Texto</p>
+<!-- Ou -->
+<p class="font-weight-bold">Texto</p>
+```
+
+<br/>
+
+### font-style
+
+| Classes | Valores |
+| --- | --- |
+| .font-style | normal |
+| .font-style | italic |
+| .font-style | oblique |
+
+**Como utilizar:**
+```html
+<p class="font-style-italic">Texto</p>
+```
+
+<br/>
+
+### line-height
+
+| Classes | Valores |
+| --- | --- |
+| .line-height-normal | 1.4 |
+| .line-height-none | 1 |
+
+**Como utilizar:**
+```html
+<p class="line-height-none">Texto</p>
+```
