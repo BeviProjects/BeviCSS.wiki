@@ -21,6 +21,20 @@ Este framework foi criado com o objetivo de auxiliar todo o desenvolvimento fron
 * * [Linha](https://github.com/BeviProjects/BeviCSS/wiki/Layout#row)
 * * [Coluna](https://github.com/BeviProjects/BeviCSS/wiki/Layout#column)
 * * [Coluna específica](https://github.com/BeviProjects/BeviCSS/wiki/Layout#coluna-especifica)
+* [Tipografia](https://github.com/BeviProjects/BeviCSS/wiki/Tipografia)
+* * [Família de fonte](https://github.com/BeviProjects/BeviCSS/wiki/Tipografia#fam%C3%ADlia-de-fonte)
+* * [Heading](https://github.com/BeviProjects/BeviCSS/wiki/Tipografia#headings)
+* * [Display](https://github.com/BeviProjects/BeviCSS/wiki/Tipografia#display)
+* * [Título](https://github.com/BeviProjects/BeviCSS/wiki/Tipografia#t%C3%ADtulo)
+* * [Texto](https://github.com/BeviProjects/BeviCSS/wiki/Tipografia#texto)
+* * [Block Content](https://github.com/BeviProjects/BeviCSS/wiki/Tipografia#block-content)
+* * [Auxiliares](https://github.com/BeviProjects/BeviCSS/wiki/Tipografia#auxiliares)
+* * * [text-align](https://github.com/BeviProjects/BeviCSS/wiki/Tipografia#text-align)
+* * * [text-transform](https://github.com/BeviProjects/BeviCSS/wiki/Tipografia#text-transform)
+* * * [text-decoration](https://github.com/BeviProjects/BeviCSS/wiki/Tipografia#text-decoration)
+* * * [font-weight](https://github.com/BeviProjects/BeviCSS/wiki/Tipografia#font-weight)
+* * * [font-style](https://github.com/BeviProjects/BeviCSS/wiki/Tipografia#font-style)
+* * * [line-height](https://github.com/BeviProjects/BeviCSS/wiki/Tipografia#line-height)
 
 <br/>
 <br/>
