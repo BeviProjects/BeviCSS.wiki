@@ -50,5 +50,23 @@ Caso desejar aplicar o tamanho de um heading em outro, é possível utilizar tam
 <br/>
 <br/>
 
+## Título
+
+### Tamanhos
+Assim como os headings os títulos possuem seus respectivos tamanhos, são eles:
+
+| Nome | Tamanho |
+| --- | --- |
+| .title-sm | 24px |
+| .title-md | 32px |
+| .title-lg | 40px |
+
+<br/>
+
+### Como utilizar
+
+```html
+<h3 class="title-md">Título</h3>
+```
 
 
