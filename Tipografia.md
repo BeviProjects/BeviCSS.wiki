@@ -50,6 +50,29 @@ Caso desejar aplicar o tamanho de um heading em outro, é possível utilizar tam
 <br/>
 <br/>
 
+## Display
+As fontes display tem como foco criar textos com tamanhos maiores que o convencional, e são definidos com a função `clamp()` do css para não ter conflito com tamanhos de telas difentes.
+
+### Tamanhos
+Assim como os headings os display possuem seus respectivos tamanhos, são eles:
+
+| Variável | Valor |
+| --- | --- |
+| --bv-display-sm | 4.5em |
+| --bv-display-md | clamp(4.5em, 5vw, 6em) |
+| --bv-display-lg | clamp(6em, 10vw, 12em) |
+
+<br/>
+
+### Como utilizar
+
+```html
+<h1 class="display-lg">Título</h1>
+```
+
+<br/>
+<br/>
+
 ## Título
 
 ### Tamanhos
@@ -85,5 +108,52 @@ Assim como os headings os textos possuem seus respectivos tamanhos, são eles:
 | --bv-text-md | 16px | 1em |
 | --bv-text-lg | 20px | 1.25em |
 | --bv-text-xl | 24px | 1.5em |
+
+<br/>
+
+### Como utilizar
+Diferente das outras classes de tipografia, os tamanhos de texto são especificados pela propriedade css `font-size`, então para aplicar deve definir que é o font size junto com o tamanho desejado dessa forma:
+
+```html
+<p class="font-size-lg">Texto</p>
+```
+
+<br/>
+<br/>
+
+## Block Content
+Um block de conteúdo para textos longos, com divisão de parágrafos ajustável.
+
+### Tamanhos
+Assim como os headings os textos possuem seus respectivos tamanhos, são eles:
+
+| Classes | PX | REM |
+| --- | --- | --- |
+| .sm | 8px | 0.5rem |
+| .md | 16px | 1rem |
+| .lg | 24px | 1.5rem |
+
+<br/>
+
+### Como utilizar
+É preciso definir que seu elemento é um `block-content`, em seguida o tamanho que deseja para espaçar os conteúdos dentro dele.
+
+```html
+<div class="block-content md">
+  <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+  <p>Id iste reiciendis laudantium quia tempora sunt dolor debitis et?</p>
+  <p>Sapiente nam tenetur dolores magnam adipisci, doloribus eaque cupiditate corporis natus voluptates!</p>
+</div>
+```
+
+ps: Caso queira algum outro tamanho de espaçamento, é possível combinar com a propriedade `gap` presente na estrutura de GAP.
+
+<br/>
+<br/>
+
+## Auxiliares
+Essas são classes que auxiliam no desenvolvimento de páginas, trazendo mais atributos css de utilidade.
+
+
 
 
