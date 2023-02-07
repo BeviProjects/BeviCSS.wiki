@@ -3,10 +3,8 @@ Toda a estrutura para tipografia estão bem definidas conforme as escolhas de de
 <br/>
 <br/>
 
-## Fonte
-
-### Variáveis
-Por padrão a Bevi utiliza da fonte Nunito apenas, tanto para títulos quanto para fontes, então o BeviCSS manterá a fonte por padrão, porém tem a possibilidade de trocar de fonte pelo [Painel de controle](https://github.com/BeviProjects/BeviCSS/wiki/Painel-de-controle#font-family)
+## Família de fonte
+Por padrão a Bevi utiliza da fonte **Nunito** apenas, tanto para títulos quanto para fontes, então o BeviCSS manterá a fonte por padrão, porém tem a possibilidade de trocar de fonte pelo [Painel de controle](https://github.com/BeviProjects/BeviCSS/wiki/Painel-de-controle#font-family)
 
 <br/>
 <br/>
